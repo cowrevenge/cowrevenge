@@ -1,4 +1,4 @@
-### Shane / Cowrevenge
+### Cowman / Cowrevenge
 
 IT and data center infrastructure across Tokyo, Korea, the Philippines, and Guam. Reverse engineering, memory tooling, and Lua/Python/C++ automation on the side.
 
